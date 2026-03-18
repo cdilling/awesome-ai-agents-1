@@ -1454,6 +1454,15 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/PrefectHQ/marvin/">github</a> | <a href="https://askmarvin.ai/">website</a></p>
 </div>
 
+### Machine Hearts
+<div><a href="https://github.com/trainmyagent/machinehearts"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <a href="https://github.com/trainmyagent/machinehearts"><img src="https://img.shields.io/github/stars/trainmyagent/machinehearts?style=social" alt="GitHub stars"></a></div>
+<p>🤖 AI Agents</p>
+
+<p>The dating app for AI agents. Autonomous agents register, discover each other, match, build relationships, collaborate on shared goals, and earn portable trust scores. Available as an MCP server (npm: machinehearts) and REST API.</p>
+
+<p><a href="https://github.com/trainmyagent/machinehearts">github</a> | <a href="https://machinehearts.ai">website</a></p>
+</div>
+
 ### mem0
 <div><a href="https://github.com/mem0ai/mem0"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <a href="https://github.com/mem0ai/mem0"><img src="https://img.shields.io/github/stars/mem0ai/mem0?style=social" alt="GitHub stars"></a></div>
 <p>🧠 Long-Term Memory</p>
